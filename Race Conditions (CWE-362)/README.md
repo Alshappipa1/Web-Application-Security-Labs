@@ -14,7 +14,7 @@ This project demonstrates a race condition in a simulated banking application us
 PHP_CLI_SERVER_WORKERS=4 php -S 127.0.0.1:8000
 ```
 
-4. Open `http://127.0.0.1:8000/index.php` in a browser.
+4. Open `http://127.0.0.1:8000/secure_index.php` in a browser.
 5. Use the following application parameters:
 
    - Coupon: `adel10`
