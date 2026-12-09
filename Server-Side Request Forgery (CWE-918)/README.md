@@ -76,7 +76,7 @@ The application no longer accepts user-controlled destination URLs.
 |---|---|---|
 | Warehouse A | Accessible by design | Accessible |
 | Warehouse B | Unauthorized access observed | Blocked |
-| Warehouse C | Not verified | Blocked |
+| Warehouse C | Unauthorized access observed | Blocked |
 | Unapproved destinations | Potentially accessible | Blocked |
 
 ## Technologies
