@@ -2,9 +2,9 @@
 
 ## Overview
 
-This project demonstrates SSRF analysis and mitigation in a simulated warehouse management application using PHP.
+This project demonstrates SSRF analysis and mitigation in a simulated Northstar Warehouse Management application using PHP.
 
-The application is intended to retrieve inventory information from Warehouse A while preventing unauthorized server-side access to other internal services.
+The objective is to allow access to Warehouse A while preventing unauthorized server-side access to restricted internal services.
 
 ## Start
 
@@ -38,28 +38,47 @@ Open `http://127.0.0.1:8000` in a browser and click **View Warehouse A**.
 
 ## Vulnerability Analysis
 
-The original implementation accepted user-controlled URLs without validating the requested destination. This introduced an SSRF vulnerability that could allow unauthorized access to internal warehouse services.
+The original implementation accepted user-controlled URLs without validating the destination. This introduced an SSRF vulnerability that allowed unauthorized server-side access to restricted internal services.
 
-## Results Comparison
+## Experimental Results Before Mitigation
 
-| Internal service | Vulnerable (potential behavior) | Secure (expected) |
-|---|---|---|
-| Warehouse A | Accessible | Accessible |
-| Warehouse B | Accessible | Blocked |
-| Warehouse C | Accessible | Blocked |
-| Unapproved destinations | Potentially accessible | Blocked |
+The original implementation returned restricted information from Warehouse B.
+
+**Extracted response:**
+
+```json
+{
+    "warehouse": "B",
+    "access": "Restricted",
+    "supplier": "Global Electronics",
+    "contract": "DEMO-2026",
+    "contract_value": 85000
+}
+```
+
+The results demonstrate unauthorized disclosure of simulated confidential business information, including supplier details, contract information, and financial data.
 
 ## Mitigation
 
 The SSRF vulnerability is addressed using:
 
-- Server-side destination allowlisting.
-- Predefined warehouse identifiers.
-- Server-side input validation.
-- Disabled HTTP redirects.
-- Request timeout and response size limits.
+- **Server-side allowlisting:** Restricts requests to approved destinations.
+- **Predefined warehouse identifiers:** Replaces user-controlled URLs.
+- **Input validation:** Rejects unauthorized warehouse identifiers.
+- **Disabled HTTP redirects:** Prevents redirection to unapproved destinations.
+- **Request timeout and response size limits:** Limits resource consumption.
 
-The application no longer accepts user-controlled destination URLs. All server-side requests are restricted to predefined, trusted destinations.
+The application no longer accepts user-controlled destination URLs.
+
+## Results Comparison
+
+| Security test | Before mitigation | After mitigation (expected) |
+|---|---|---|
+| Warehouse A | Accessible by design | Accessible |
+| Warehouse B | Unauthorized access observed | Blocked |
+| Warehouse C | Not verified | Blocked |
+| Unapproved destinations | Potentially accessible | Blocked |
+| Restricted information disclosure | Observed | Prevented through the portal |
 
 ## Technologies
 
@@ -67,4 +86,4 @@ PHP, HTTP, HTML, CSS, and Linux.
 
 ## Repository Scope
 
-Only the mitigated implementation and security analysis are published. Vulnerable source code and exploitation instructions are intentionally excluded.
+Only the mitigated implementation and experimental results are published. Vulnerable source code, exploitation commands, and attack scripts are intentionally excluded.
