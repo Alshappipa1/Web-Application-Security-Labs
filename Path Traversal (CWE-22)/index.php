@@ -1,20 +1,30 @@
 <?php
 
-$input1 = 'storage/statements/2026/';   // fixed
+$input1 = realpath(__DIR__ . '/storage/statements/2026/');
 $error = '';
+$content = null;
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     $label = $_POST['file'] ?? '';
 
+    // Allow only the intended statement filenames
+    $allowed = ['checking-10.txt', 'checking-11.txt'];
 
-    if ($input1 !== false && is_string($label)) {
+    if ($input1 !== false &&
+        is_string($label) &&
+        in_array($label, $allowed, true)) {
 
-        $input = $input1 . $label; 
-        $filtered = str_replace('../', '', $input); 
-        $filtered = realpath($filtered);
+        $input = $input1 . DIRECTORY_SEPARATOR . $label;
 
-        if ($filtered !== false) {
+        $filtered = realpath($input);
+
+        // Verify that the file remains inside the allowed directory
+        if ($filtered !== false &&
+            strpos($filtered, $input1 . DIRECTORY_SEPARATOR) === 0 &&
+            is_file($filtered) &&
+            is_readable($filtered)) {
+
             // Download the file
             if (($_POST['action'] ?? '') === 'download') {
 
@@ -29,6 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $content = file_get_contents($filtered);
 
             if ($content === false) {
+
                 $content = null;
                 $error = 'Unable to read file.';
             }
