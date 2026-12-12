@@ -1,0 +1,7 @@
+STATEMENTS
+NORTHSTAR CREDIT UNION | DEMO STATEMENT
+Member: Adel   Checking ending 1042   November 2026
+Opening balance   $1,050.00
+Payroll deposit     $650.00
+Grocery purchase    -$85.00
+Closing balance   $1,615.00

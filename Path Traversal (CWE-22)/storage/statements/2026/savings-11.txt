@@ -1,0 +1,6 @@
+STATEMENTS
+NORTHSTAR CREDIT UNION | DEMO STATEMENT
+Member: Adel   Savings ending 2908   November 2026
+Opening balance   $2,000.00
+Interest credit       $2.00
+Closing balance   $2,002.00
