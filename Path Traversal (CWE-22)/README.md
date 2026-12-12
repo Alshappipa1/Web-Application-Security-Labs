@@ -59,9 +59,54 @@ information and restricted files.
 
 ## 5. Security Fix
 
-- Resolve the requested file path using `realpath()`.
-- Verify that the resolved path remains inside the authorized directory.
-- Reject unauthorized file requests.
+The vulnerable code in `index.php` was updated to prevent
+unauthorized access to files outside the permitted directory.
+
+### Secure Implementation
+
+**1. Resolve the authorized directory:**
+
+```php
+$input1 = realpath(__DIR__ . '/storage/statements/2026/');
+```
+
+**2. Allow only authorized filenames:**
+
+```php
+$allowed = ['checking-10.txt', 'checking-11.txt'];
+
+in_array($label, $allowed, true)
+```
+
+**3. Resolve the requested file path:**
+
+```php
+$filtered = realpath($input);
+```
+
+**4. Verify directory boundaries and file validity:**
+
+```php
+if ($filtered !== false &&
+    strpos($filtered, $input1 . DIRECTORY_SEPARATOR) === 0 &&
+    is_file($filtered) &&
+    is_readable($filtered)) {
+```
+
+The main security fix is combining filename validation with
+directory-boundary verification.
+
+## 6. Expected Results After the Security Fix
+
+| Request | Before Fix | After Fix |
+|---|---|---|
+| Authorized bank statements | Allowed | Allowed |
+| Restricted savings statements | Accessible | Denied |
+| Internal documents | Accessible | Denied |
+| Private information | Accessible | Denied |
+
+The updated PHP endpoint prevents Path Traversal by restricting
+file access to authorized files within the permitted directory.
 
 ## Disclaimer
 
@@ -70,3 +115,4 @@ local security testing only.
 
 The goal is to demonstrate how Path Traversal vulnerabilities
 occur, their security impact, and how to prevent them.
+
