@@ -29,27 +29,6 @@ $message_id = (int) $_GET["id"];
 $user_id = (int) $_SESSION["user_id"];
 
 
-
-    
-$stmt = $db->prepare(
-    "SELECT *
-     FROM messages
-     WHERE id = ?
-    "
-);
-
-$stmt->execute([
-    $message_id
-]);
-
-
-   
-    
-
-
-
-/* Secure query: check message ID and ownership */
-/*
 $stmt = $db->prepare(
     "SELECT *
      FROM messages
@@ -62,7 +41,6 @@ $stmt->execute([
     $user_id
 ]);
 
-*/
 $msg = $stmt->fetch(
     PDO::FETCH_ASSOC
 );
