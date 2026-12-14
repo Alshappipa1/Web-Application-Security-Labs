@@ -18,14 +18,15 @@ The project focuses on practical cybersecurity education through controlled loca
 
 | ID | Vulnerability | CWE |
 |---|---|---|
-| 01 | SQL Injection | CWE-89 |
-| 02 | Cross-Site Scripting (XSS) | CWE-79 |
-| 03 | [Cross-Site Request Forgery (CWE-352)](./Cross-Site%20Request%20Forgery%20%28CWE-352%29/) | CWE-352 || 04 | Insecure Direct Object References (IDOR) | CWE-639 |
-| 05 | Insecure File Upload | CWE-434 |
-| 06 | Session Management Security | Multiple CWEs |
-| 07 | Race Conditions | CWE-362 |
-| 08 | Server-Side Request Forgery (SSRF) | CWE-918 |
-| 09 | Path Traversal | CWE-22 |
+| 01 | [SQL Injection](./SQL%20Injection%20%28CWE-89%29/) | CWE-89 |
+| 02 | [Cross-Site Scripting (XSS)](./Cross-Site%20Scripting%20%28CWE-79%29/) | CWE-79 |
+| 03 | [Cross-Site Request Forgery (CSRF)](./Cross-Site%20Request%20Forgery%20%28CWE-352%29/) | CWE-352 |
+| 04 | [Insecure Direct Object References (IDOR)](./Insecure%20Direct%20Object%20References%20%28CWE-639%29/) | CWE-639 |
+| 05 | [Insecure File Upload](./Insecure%20File%20Upload%20%28CWE-434%29/) | CWE-434 |
+| 06 | [Session Management Security](./Session%20Management%20Security/) | Multiple CWEs |
+| 07 | [Race Conditions](./Race%20Conditions%20%28CWE-362%29/) | CWE-362 |
+| 08 | [Server-Side Request Forgery (SSRF)](./Server-Side%20Request%20Forgery%20%28CWE-918%29/) | CWE-918 |
+| 09 | [Path Traversal](./Path%20Traversal%20%28CWE-22%29/) | CWE-22 |
 
 ## Laboratory Methodology
 
