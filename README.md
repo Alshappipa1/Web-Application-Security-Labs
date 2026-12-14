@@ -20,7 +20,7 @@ The project focuses on practical cybersecurity education through controlled loca
 |---|---|---|
 | 01 | SQL Injection | CWE-89 |
 | 02 | Cross-Site Scripting (XSS) | CWE-79 |
-| 03 | Cross-Site Request Forgery (CSRF) (./Cross-Site Request Forgery (CWE-352)/) | CWE-352 |
+| 03 | [Cross-Site Request Forgery (CWE-352)](./Cross-Site Request Forgery (CWE-352)/) | CWE-352 |
 | 04 | Insecure Direct Object References (IDOR) | CWE-639 |
 | 05 | Insecure File Upload | CWE-434 |
 | 06 | Session Management Security | Multiple CWEs |
