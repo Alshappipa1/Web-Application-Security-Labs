@@ -65,10 +65,6 @@ compromise the confidentiality of private user data.
 
 ![Stored XSS Results](./images/vulnerable-result.png)
 
-## 7. Expected Results
 
--   HTML tags are displayed as plain text.
--   User-submitted JavaScript is not executed.
--   Private secret codes remain private during this test.
 
 This lab is intended for local educational use with fictional information only. The expected results have not been verified through runtime testing.
