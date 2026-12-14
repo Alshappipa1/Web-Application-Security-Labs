@@ -55,7 +55,17 @@ The Content Security Policy provides an additional layer of protection:
 script-src 'none';
 ```
 
-## 6. Expected Results
+## 6. Vulnerable Version – Results
+
+When logged in as Adel, we can see the other users'
+fictional secret codes in Adel's private inbox.
+
+This demonstrates how a Stored XSS vulnerability can
+compromise the confidentiality of private user data.
+
+![Stored XSS Results](./images/vulnerable-result.png)
+
+## 7. Expected Results
 
 -   HTML tags are displayed as plain text.
 -   User-submitted JavaScript is not executed.
