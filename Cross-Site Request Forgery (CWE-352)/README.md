@@ -89,18 +89,7 @@ The server must identify the account using the authenticated session rather than
 | Missing CSRF token | HTTP 403 Forbidden |
 | Invalid CSRF token | HTTP 403 Forbidden |
 
-### 7. Screenshots
 
-Add screenshots of the local lab using fictional data only.
-
-**Secure password-change form:**
-
-![Secure password-change form](./images/secure-form.png)
-
-**CSRF protection result:**
-
-![CSRF protection result](./images/secure-result.png)
 
 ### 8. Limitations
-
-This is a local educational lab, not a production-ready authentication system. The updated `change-password.php` must contain the token validation shown above. Its final implementation and runtime behavior have not been verified. Production applications should also require current-password verification, regenerate session IDs after login, and use HTTPS with secure session cookies.
+This lab is designed for educational and teaching purposes, specifically to demonstrate Cross-Site Request Forgery (CSRF — CWE-352) and how to prevent it. Other security vulnerabilities may still exist in the application, as the primary focus of this lab is understanding, identifying, and mitigating CSRF rather than securing the entire application. This application is intended for local educational use only and should not be deployed in a production environment.
