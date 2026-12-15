@@ -1,6 +1,7 @@
 
 # Path Traversal – CWE-22
-![Server-Side Request Forgery Banner](./Server-Side%20Request%20Forgery.png)
+![Path Traversal Banner](./Path%20Traversal.png)
+
 ## Overview
 
 This project demonstrates a Path Traversal vulnerability in a PHP
