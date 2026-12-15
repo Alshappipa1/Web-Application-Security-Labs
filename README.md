@@ -1,5 +1,7 @@
 # Web Application Security Labs — OWASP & CWE
 
+![Web Application Security Labs](./web-security-banner.png)
+
 ## Overview
 
 A collection of hands-on web application security labs covering common vulnerabilities aligned with selected OWASP Top 10 risks and MITRE CWE classifications.
