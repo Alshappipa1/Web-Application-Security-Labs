@@ -5,8 +5,10 @@
 
 A collection of hands-on web application security labs covering common vulnerabilities aligned with selected OWASP Top 10 risks and MITRE CWE classifications.
 
-Each lab includes vulnerability analysis, security impact, demonstration results, mitigation techniques, and secure implementation. Vulnerable source code is not publicly distributed.
-
+> [!CAUTION]
+> **Vulnerable source code and attack scripts are intentionally not included in this repository.**
+>
+> The purpose of this lab is to understand the vulnerability, its security impact, and appropriate mitigation techniques. Only the secure implementation and demonstration results are provided for educational purposes.
 ## Security Labs
 
 | ID | Vulnerability | CWE |
