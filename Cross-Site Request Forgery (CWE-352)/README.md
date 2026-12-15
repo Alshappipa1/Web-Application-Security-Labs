@@ -27,11 +27,21 @@ Create an account as Adel using a fictional practice password. Log in with the s
 
 ### 4. Change Your Password
 
-The username is automatically populated from the authenticated session and displayed as read-only. Enter a new practice password and click **Change Password**.
+The username is automatically populated from the authenticated
+session and displayed as read-only.
 
-The expected result is a successful password change when the request contains a valid CSRF token. Log out and sign in with the new password to verify the change.
+Enter a new practice password and click **Change Password**.
 
-## Vulnerable Version – Results
+Log out and sign in with the new password to verify that the
+password was successfully changed.
+
+
+### 5. CSRF Demonstration
+
+The `demo.php` page is used to demonstrate the security
+impact of Cross-Site Request Forgery (CSRF).
+
+#### Vulnerable Version – Results
 
 The vulnerable version does not validate a CSRF token
 before processing password-change requests.
@@ -39,12 +49,19 @@ before processing password-change requests.
 As a result, an authenticated user's password may be
 changed without their knowledge or consent.
 
-This demonstrates the security impact of Cross-Site
-Request Forgery (CSRF — CWE-352).
-
 ![CSRF Vulnerability Results](./images/vulnerable-result.png)
 
-### 5. How We Fixed the Vulnerability
+
+#### Secure Version – Expected Results
+
+After implementing CSRF protection, requests without
+a valid CSRF token are rejected with HTTP 403 Forbidden.
+
+The user's password remains unchanged.
+
+![CSRF Secure Results](./images/secure-result.png)
+
+### 6. How We Fixed the Vulnerability
 
 The original password-change handler checked the login session but did not validate a CSRF token. The fix consists of three steps.
 
@@ -81,7 +98,7 @@ if (
 
 The server must identify the account using the authenticated session rather than trusting a submitted username. The read-only username field is a usability improvement, not a security control.
 
-### 6. Expected Results
+### 7. Expected Results
 
 | Request | Expected result |
 |---|---|
