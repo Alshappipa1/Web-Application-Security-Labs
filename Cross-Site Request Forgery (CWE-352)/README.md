@@ -31,6 +31,19 @@ The username is automatically populated from the authenticated session and displ
 
 The expected result is a successful password change when the request contains a valid CSRF token. Log out and sign in with the new password to verify the change.
 
+## Vulnerable Version – Results
+
+The vulnerable version does not validate a CSRF token
+before processing password-change requests.
+
+As a result, an authenticated user's password may be
+changed without their knowledge or consent.
+
+This demonstrates the security impact of Cross-Site
+Request Forgery (CSRF — CWE-352).
+
+![CSRF Vulnerability Results](./images/vulnerable-result.png)
+
 ### 5. How We Fixed the Vulnerability
 
 The original password-change handler checked the login session but did not validate a CSRF token. The fix consists of three steps.
