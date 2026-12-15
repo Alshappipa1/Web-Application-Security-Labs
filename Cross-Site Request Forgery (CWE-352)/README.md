@@ -1,5 +1,6 @@
 
 # Cross-Site Request Forgery (CSRF — CWE-352)
+![CSRF Banner](./images/CSRF%20Attack%20Flow_%20CWE-352-6.png)
 
 ## Secure Version
 
