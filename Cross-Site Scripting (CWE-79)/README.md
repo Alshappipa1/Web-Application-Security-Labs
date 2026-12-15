@@ -1,4 +1,5 @@
 # Stored Cross-Site Scripting (XSS) --- Secure Lab
+![Cross-Site Scripting Banner](./images/Cross-Site%20Scripting%20Alert%20%28XSS%29-4.png)
 
 **CWE-79: Cross-Site Scripting**
 
