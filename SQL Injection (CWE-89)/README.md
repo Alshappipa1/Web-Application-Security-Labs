@@ -1,7 +1,7 @@
 
 # SQL Injection (CWE-89) — Secure Version
 
-![SQL Injection Banner](./SQL%20Injection%20Cybersecurity%20Lab%20Banner-1.png)
+![SQL Injection Banner](./images/SQL%20Injection%20Cybersecurity%20Lab%20Banner-1.png)
 
 ## 1. Objective
 
