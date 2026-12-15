@@ -1,6 +1,6 @@
 
 # IDOR – Insecure Direct Object Reference
-![IDOR Banner](./IDOR%20Vulnerability%20Dashboard%20Alert-8.png)
+![IDOR Banner](./IDOR.png)
 
 ## Overview
 
