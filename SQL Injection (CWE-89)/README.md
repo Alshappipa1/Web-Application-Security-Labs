@@ -68,6 +68,20 @@ Only messages belonging to Adel should appear in the search results. Other users
 ![Secure SQL Injection Results](./images/secure-result.png)
 -->
 
+## 7. Vulnerable Version – Results
+
+The vulnerable version does not properly separate user
+input from SQL instructions.
+
+Although we are logged in as Adel (user ID 1), the SQL
+Injection vulnerability can expose messages belonging
+to other users.
+
+This demonstrates how SQL Injection (CWE-89) can
+compromise data confidentiality and access control.
+
+![SQL Injection Results](./images/vulnerable-result.png)
+
 ## 7. Limitations
 
 This is a local educational lab, not a production application. Authentication is simulated, and the SQLite database should be stored outside the publicly served directory in a real deployment. The expected results are based on source-code review and have not been verified by running the application.
