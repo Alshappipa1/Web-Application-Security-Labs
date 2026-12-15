@@ -1,4 +1,5 @@
 # Race Condition Mitigation (CWE-362)
+![Race Conditions Banner](./Race%20Conditions.png)
 
 ## Overview
 
