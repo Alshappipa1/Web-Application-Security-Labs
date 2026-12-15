@@ -1,6 +1,6 @@
 # Web Application Security Labs — OWASP & CWE
 
-![Web Application Security Labs](./web-security-banner.png)
+![Web Application Security Labs](./Web Application Security Labs Banner.png)
 
 ## Overview
 
