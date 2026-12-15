@@ -1,4 +1,5 @@
 # Server-Side Request Forgery Mitigation (CWE-918)
+![Server-Side Request Forgery Banner](./Server-Side%20Request%20Forgery.png)
 
 ## Overview
 
