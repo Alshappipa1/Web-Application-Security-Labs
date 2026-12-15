@@ -1,6 +1,8 @@
 
 # SQL Injection (CWE-89) — Secure Version
 
+![SQL Injection Banner](./SQL%20Injection%20Cybersecurity%20Lab%20Banner-1.png)
+
 ## 1. Objective
 
 This educational lab demonstrates how prepared statements and parameterized queries prevent SQL injection and restrict search results to the current user's messages.
